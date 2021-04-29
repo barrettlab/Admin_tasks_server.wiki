@@ -12,7 +12,7 @@ sudo mkdir conda_envs
 ```
 ### Make the dir excutable
 ```bash
-sudo chmod -R 777 conda envs
+sudo chmod -R 777 conda_envs
 cd conda_envs
 ```
 ### Now, re-download Anaconda3, You will set up you conda environment in /usr/local/src/conda_envs 
